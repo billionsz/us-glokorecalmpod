@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://us-glokorecalmpod.onrender.com/sitemap.xml
